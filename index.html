@@ -1,0 +1,57 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Marker</title>
+    <link rel="stylesheet" href="fontawesome/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="bootstrap-5.3.5-dist/bootstrap-5.3.5-dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="container pt-2">
+      <h1 class="pb-2 text-muted">Bookmarker </h1>
+      <hr>
+
+     <div class="form-project text-center my-5 py-4 ">
+       <div class="form-group mx-5 ">
+        <label class="text-center font-weight-bold">Site Name</label>
+        <input id="name" type="text" class="form-control" placeholder="Bookmark Name">
+      </div>
+      <div class="form-group mx-5 ">
+        <label class="text-center font-weight-bold">Site Name</label>
+        <input id="url" type="text" class="form-control" placeholder="Website URL">
+      </div>
+      <button id="addBtn"  class="btn btn-primary"> submit</button>
+     </div>
+
+    <input onkeyup="search(this.value)" class="my-3 form-control" placeholder="search by bookmark name" >
+
+
+      <div class="output">
+      <table class="table">
+        <thead></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <hr>
+
+    <footer>
+      <h6 class="text-muted"> 2025 Book MarkerInc</h6>
+    </footer>
+    </div>
+
+  
+
+    
+    <script src="../Bookmark/Js/index.js"></script>
+    <script src="bootstrap-5.3.5-dist/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  </body>
+</html>
+
+
+
+
